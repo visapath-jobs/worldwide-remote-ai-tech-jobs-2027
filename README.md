@@ -7,7 +7,7 @@
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 140 | 27 | 8 | 2026-12-23 10:23 UTC |
+| 140 | 27 | 8 | 2026-12-23 12:00 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
@@ -147,7 +147,7 @@
 | HungerRush | Product Marketing Manager, Menufy | Houston, US · US | — | Remote | 15d | [Apply](https://hungerrush.breezy.hr/p/b8e28f55c02d-product-marketing-manager-menufy) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
 | IFS | Principal Product Designer, AI Experiences | Itasca, Illinois, us · US | — | Remote | 15d | [Apply](https://jobs.smartrecruiters.com/IFS1/744000165766099-principal-product-designer-ai-experiences?oga=true) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
 | Natter | Staff Product Designer | Remote - GMT \*/-3hrs · GB | — | Remote | 15d | [Apply](https://jobs.ashbyhq.com/Natter/a2e2c980-d6e0-4808-96ee-23349d753fb8/application) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
-| Termgrid Inc. | Product Designer - Remote | San Francisco · US | — | Remote | 18d | [Apply](https://jobs.lever.co/termgrid/1d06d128-233a-48c5-8d88-7ee136599db3/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
+| Termgrid Inc. | Product Designer - Remote | San Francisco · US | — | Remote | 19d | [Apply](https://jobs.lever.co/termgrid/1d06d128-233a-48c5-8d88-7ee136599db3/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
 | Sherweb | Product Manager, Business Apps &amp; AI | Québec, Province, QC, Canada · CA | — | Remote | 21d | [Apply](https://recruiting.ultipro.ca/SHE5001SHER/JobBoard/167a1750-904f-40d0-baae-97445bab89ea/OpportunityDetail?opportunityId=d3f76538-11b6-495e-a17b-93b4c911fb6f) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
 | Luxury Presence | Staff Product Designer, Design Systems | United States · US | — | Remote | 21d | [Apply](https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
 | Enverus | Staff Product Designer - 26457 | Austin, Texas, United States; Remote, United States · US | — | Remote | 1mo | [Apply](https://jobs.jobvite.com/enverus/job/o3U6Afwn/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=worldwide-remote-ai-tech-jobs-2027) |
