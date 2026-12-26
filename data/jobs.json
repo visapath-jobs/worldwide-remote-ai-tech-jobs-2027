@@ -1056,17 +1056,6 @@
     "apply_url": "https://jobs.gsk.com/us/en/job/449775"
   },
   {
-    "company": "Insulet Corporation",
-    "title": "Clinical Services Manager and Clinical Product Educator",
-    "location": "Brisbane, Queensland",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Brisbane-Queensland/Clinical-Services-Manager-and-Clinical-Product-Educator_REQ-2026-19743"
-  },
-  {
     "company": "Select Source Solutions",
     "title": "Software Engineer II – Full Stack & Geospatial Applications",
     "location": "Remote",
@@ -1241,6 +1230,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-10T00:03:44Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/EiT1Ks/jobs/senior-product-designer-ai-native_amsterdam_e5as5dii"
+  },
+  {
+    "company": "Greenlight Financial Technology",
+    "title": "Senior Product Designer",
+    "location": "Atlanta (Remote Friendly)",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-09T22:55:46Z",
+    "apply_url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f/apply"
   },
   {
     "company": "Coinbase",
