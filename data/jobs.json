@@ -77,6 +77,17 @@
     "apply_url": "https://jobs.ashbyhq.com/ocrolus/20131c72-059b-433b-a25e-79abaafaf499/application"
   },
   {
+    "company": "ClickHouse",
+    "title": "Staff Product Manager, Compliance",
+    "location": "United States; Denver; Chicago; Seattle; Austin; Phoenix; Washington D.C.; New York; Boston; San Francisco",
+    "country": "US",
+    "salary": "USD 220,000–290,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T21:27:00Z",
+    "apply_url": "https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283/application"
+  },
+  {
     "company": "Clera",
     "title": "Machine Learning Engineer",
     "location": "United States (Remote)",
@@ -176,28 +187,6 @@
     "apply_url": "https://vivsofttechnologiesfa.applytojob.com/apply/jobs/details/suFlcMVxx5"
   },
   {
-    "company": "Fathom Management LLC",
-    "title": "Senior Systems Engineer – Angular / Node.js Full-Stack Developer",
-    "location": "USA, 78741",
-    "country": "US",
-    "salary": "USD 110,000–120,000/year",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-20T00:00:00Z",
-    "apply_url": "https://fathomanagement.isolvedhire.com/jobs/1916082"
-  },
-  {
-    "company": "Clera",
-    "title": "Technical Program Manager, Product and Research",
-    "location": "Palo Alto",
-    "country": "US",
-    "salary": "USD 250,000–500,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-19T19:02:06Z",
-    "apply_url": "https://jobs.ashbyhq.com/Clera/9f943409-db48-4193-995c-c1974663c1fc/application"
-  },
-  {
     "company": "Roblox",
     "title": "Principal Machine Learning Engineer (Reliability)",
     "location": "San Mateo, CA, United States",
@@ -229,6 +218,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-14T00:13:00Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/RLuq6p/jobs/senior-machine-learning-engineer_new-york_hcy6633o"
+  },
+  {
+    "company": "Divergent Technologies",
+    "title": "Staff Full Stack Software Engineer",
+    "location": "Torrance, United States",
+    "country": "US",
+    "salary": "USD 122,430–224,500/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T00:08:57Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/ZIgdeC/jobs/staff-full-stack-software-engineer_torrance_vmipjmx6"
   },
   {
     "company": "NewtonX",
@@ -309,17 +309,6 @@
   },
   {
     "company": "Affirm",
-    "title": "Backend Software Engineer",
-    "location": "New York, United States",
-    "country": "US",
-    "salary": "USD 115,000–180,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-10T00:03:32Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/SaJQ4u/jobs/backend-software-engineer_new-york_4mr2zbph"
-  },
-  {
-    "company": "Affirm",
     "title": "Staff Product Designer (Loyalty Buyer Protection)",
     "location": "New York, United States",
     "country": "US",
@@ -330,15 +319,15 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/SaJQ4u/jobs/staff-product-designer-loyalty-buyer-protection_new-york_kckgbnoq"
   },
   {
-    "company": "Stellar Cyber",
-    "title": "Security Machine Learning Engineer / Researcher",
+    "company": "Coinbase",
+    "title": "Senior Data Scientist (Platform)",
     "location": "United States",
     "country": "US",
-    "salary": "USD 150,000–215,000/year",
+    "salary": "USD 180,370–212,200/year",
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-12-09T00:19:19Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/i2SbIa/jobs/security-machine-learning-engineer-researcher_us_qujal2gi"
+    "posted_at": "2026-12-09T00:08:15Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/v9N3ax/jobs/senior-data-scientist-platform_us_3tztcymq"
   },
   {
     "company": "Airbnb",
@@ -704,28 +693,6 @@
     "apply_url": "https://globalinformation.applicantpro.com/jobs/4316679"
   },
   {
-    "company": "TD",
-    "title": "Data Scientist II - FCRM",
-    "location": "Mount Laurel, New Jersey | Lexington, South Carolina | Greenville, South Carolina | Wilmington, Delaware | Fort Lauderdale, Florida | Jacksonville, Florida | New York, New York | Charlotte, North Carolina | Lewiston, Maine | Boston, Massachusetts | Portland, Maine | Vienna, Virginia",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T00:00:00Z",
-    "apply_url": "https://td.wd3.myworkdayjobs.com/td_bank_careers/job/Mount-Laurel-New-Jersey/Data-Scientist-II---FCRM_R_1529502"
-  },
-  {
-    "company": "TD",
-    "title": "Data Scientist III - FCRM",
-    "location": "Mount Laurel, New Jersey | Lexington, South Carolina | Greenville, South Carolina | Wilmington, Delaware | Fort Lauderdale, Florida | Jacksonville, Florida | New York, New York | Charlotte, North Carolina | Lewiston, Maine | Boston, Massachusetts | Portland, Maine | Vienna, Virginia",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T00:00:00Z",
-    "apply_url": "https://td.wd3.myworkdayjobs.com/td_bank_careers/job/Mount-Laurel-New-Jersey/Data-Scientist-III---FCRM_R_1529514"
-  },
-  {
     "company": "Veryon",
     "title": "Product Marketing Manager, Business Aviation",
     "location": "GB",
@@ -845,6 +812,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T07:57:02Z",
     "apply_url": "https://apply.workable.com/j/8BF0097F3A"
+  },
+  {
+    "company": "Bjak",
+    "title": "Product Manager - AI Stockbroking",
+    "location": "Germany",
+    "country": "DE",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T03:24:30Z",
+    "apply_url": "https://jobs.ashbyhq.com/bjakcareer/a314426a-2f25-4453-888d-bd6b44ecf116/application"
   },
   {
     "company": "MARKANT Deutschland",
@@ -1067,17 +1045,6 @@
     "apply_url": "https://selectsourcesolutions.applytojob.com/apply/jobs/details/lUOEl58d45"
   },
   {
-    "company": "Ohana Helps",
-    "title": "Founding Full-Stack Engineer / Technical Lead",
-    "location": "Maricopa",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-19T22:54:51Z",
-    "apply_url": "https://wellfound.com/jobs/4135833-full-stack-engineer"
-  },
-  {
     "company": "Spatial Front, Inc",
     "title": "Senior Full-Stack Software Engineer (Node.js)",
     "location": "US",
@@ -1175,6 +1142,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-15T00:00:00Z",
     "apply_url": "https://nvidia.eightfold.ai/careers/job/893399329075"
+  },
+  {
+    "company": "Blue Light Card",
+    "title": "Senior Full Stack Engineer - Search",
+    "location": "Leicester, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T23:01:58Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/xBPtBa/jobs/senior-full-stack-engineer-search_leicester"
   },
   {
     "company": "hyperexponential",
@@ -1320,6 +1298,17 @@
     "apply_url": "https://nvidia.eightfold.ai/careers/job/893396598743"
   },
   {
+    "company": "Twilio",
+    "title": "Staff Software Engineer, Backend",
+    "location": "US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-04T19:16:18Z",
+    "apply_url": "https://twilio.eightfold.ai/careers/job/1099557544190"
+  },
+  {
     "company": "ClearOne Advantage",
     "title": "Data Scientist",
     "location": "Phoenix, AZ",
@@ -1406,17 +1395,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-24T09:35:09Z",
     "apply_url": "https://apply.workable.com/j/73320E5151"
-  },
-  {
-    "company": "Twilio",
-    "title": "Staff, Applied Data Scientist",
-    "location": "US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-20T13:56:27Z",
-    "apply_url": "https://twilio.eightfold.ai/careers/job/1099557271290"
   },
   {
     "company": "Learnosity",
@@ -1681,5 +1659,27 @@
     "workplace_type": "remote",
     "posted_at": "2019-04-11T23:12:18Z",
     "apply_url": "https://jobs.lever.co/entefy/f4710c1b-fc48-4b51-bc80-557285b35385/apply"
+  },
+  {
+    "company": "ActioNet, Inc.",
+    "title": "Sr. Data Scientist",
+    "location": "Remote, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": null,
+    "apply_url": "https://jobs.jobvite.com/actionet/job/owm7zfwi/apply"
+  },
+  {
+    "company": "IMCS Group",
+    "title": "Data Scientist",
+    "location": "Irving, Texas, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": null,
+    "apply_url": "https://imcsgroup78656.hire.trakstar.com/jobs/fk02c1l/"
   }
 ]
