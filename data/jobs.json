@@ -11,6 +11,17 @@
     "apply_url": "https://wellfound.com/jobs/5377285-product-designer-ui-ux"
   },
   {
+    "company": "Flatirons Solutions",
+    "title": "Senior Product Manager",
+    "location": "Boulder, CO",
+    "country": "US",
+    "salary": "USD 150,000–200,000",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-24T14:21:03Z",
+    "apply_url": "https://flatironssolutions.pinpointhq.com/en/postings/aff2d5df-0fd2-4a8d-a12b-98c64cda5c34"
+  },
+  {
     "company": "True Talent Solutions Partners",
     "title": "Senior / Staff Software Engineer",
     "location": "Canada (Remote); Porto; Montreal; Toronto; Vancouver",
@@ -185,28 +196,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-21T18:47:43Z",
     "apply_url": "https://jobs.ashbyhq.com/true-talent-solutions-partners/8c94bf39-f0a3-4060-9d40-a0502f02791d/application"
-  },
-  {
-    "company": "Clera",
-    "title": "Founding AI/ML Engineer",
-    "location": "San Jose",
-    "country": "US",
-    "salary": "USD 200,000–400,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T17:05:49Z",
-    "apply_url": "https://jobs.ashbyhq.com/Clera/7e64d5cf-d4c5-4aa7-8c0f-1a145f7abf2f/application"
-  },
-  {
-    "company": "AeroVect",
-    "title": "Staff Full Stack Engineer, Infrastructure",
-    "location": "Toronto - Remote; Poland; Stockholm; London; Berlin; Amsterdam; Paris; Frankfurt; United Kingdom (Remote); Vancouver - Remote; Munich",
-    "country": "CA",
-    "salary": "CAD 170,000–200,000/year",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T14:11:23Z",
-    "apply_url": "https://jobs.ashbyhq.com/AeroVect/c34b7c6b-5c1b-4689-a02c-f0b2c94bd961/application"
   },
   {
     "company": "VivSoft Technologies",
@@ -561,6 +550,17 @@
     "apply_url": "https://apply.workable.com/j/D9FEDF91BC"
   },
   {
+    "company": "BetterUp",
+    "title": "Software Engineer, Automation and Integrations (Legal Technology)",
+    "location": "Toronto (Remote)",
+    "country": "CA",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-23T22:14:37Z",
+    "apply_url": "https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7/application"
+  },
+  {
     "company": "SPREAD GmbH",
     "title": "Senior Product Marketing Manager (f/m/d)",
     "location": "Berlin, Germany",
@@ -625,17 +625,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-23T17:05:17Z",
     "apply_url": "https://jobs.ashbyhq.com/paddle/c7c490d4-dfac-4921-bfe5-4e61e6ad8387/application"
-  },
-  {
-    "company": "Grapple Law",
-    "title": "Senior Product Manager",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T15:03:12Z",
-    "apply_url": "https://apply.workable.com/j/3EFDF09C93"
   },
   {
     "company": "Prointegrate",
@@ -968,6 +957,17 @@
     "apply_url": "https://www.heyjobs.co/de-de/jobs/06601d15-953f-4d30-a4a8-ac9f9f8d29a4?utm_content=ad_link&utm_medium=sjm-pr&utm_source=jobboerse"
   },
   {
+    "company": "TRM Labs",
+    "title": "Senior AI Engineer - Legal",
+    "location": "United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-21T22:18:04Z",
+    "apply_url": "https://jobs.ashbyhq.com/trm-labs/4bc7db79-7e58-4ece-86d8-062d2a790521/application"
+  },
+  {
     "company": "Kenfont",
     "title": "Senior Full Stack AI & Cloud Engineer",
     "location": "Dallas; Bothell",
@@ -977,28 +977,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-21T19:55:12Z",
     "apply_url": "https://wellfound.com/jobs/5377373-senior-full-stack-ai-cloud-engineer"
-  },
-  {
-    "company": "Clever Real Estate",
-    "title": "Staff Full Stack Software Engineer",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T16:53:54Z",
-    "apply_url": "https://clever-real-estate.breezy.hr/p/b03c4c5ce1ad-staff-full-stack-software-engineer"
-  },
-  {
-    "company": "EULER",
-    "title": "Product Designer",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T14:59:56Z",
-    "apply_url": "https://euler.breezy.hr/p/493f9623505f-product-designer"
   },
   {
     "company": "Sport Alliance GmbH",
@@ -1241,6 +1219,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-11T11:16:22Z",
     "apply_url": "https://jobs.gem.com/accellor/am9icG9zdDr9n62DKgKBGDHs5gG2-p33"
+  },
+  {
+    "company": "Viasat",
+    "title": "Senior Software Engineer - Full-Stack",
+    "location": "Carlsbad, California; Remote (excluding ND, VT, or RI), United States; Germantown, Maryland",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T19:55:00Z",
+    "apply_url": "https://careers-viasat.icims.com/jobs/10116/login"
+  },
+  {
+    "company": "Provenir Inc",
+    "title": "Principal Product Designer",
+    "location": "North America",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T16:57:05Z",
+    "apply_url": "https://jobs.ashbyhq.com/ProvenirInc/c943bfab-a9b9-478f-9c42-792514baf227/application"
   },
   {
     "company": "Agriplace",
@@ -1549,6 +1549,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-22T21:05:34Z",
     "apply_url": "https://twilio.eightfold.ai/careers/job/1099556720865"
+  },
+  {
+    "company": "Lingraphica",
+    "title": "Sr. Product Designer (Remote)",
+    "location": "Princeton, NJ, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-21T13:56:50Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Lingraphica/744000156812949-sr-product-designer-remote-?oga=true"
   },
   {
     "company": "Care.com",
