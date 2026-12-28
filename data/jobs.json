@@ -88,17 +88,6 @@
     "apply_url": "https://jobs.ashbyhq.com/rain-technologies/835c0787-8909-465d-b928-e8e6bab1647c/application"
   },
   {
-    "company": "ClickHouse",
-    "title": "Staff Product Manager, Compliance",
-    "location": "United States; Denver; Chicago; Seattle; Austin; Phoenix; Washington D.C.; New York; Boston; San Francisco",
-    "country": "US",
-    "salary": "USD 220,000–290,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T21:27:00Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283/application"
-  },
-  {
     "company": "Clera",
     "title": "Machine Learning Engineer",
     "location": "United States (Remote)",
@@ -1012,50 +1001,6 @@
     "apply_url": "https://jobs.eu.lever.co/sportalliance/c87d4549-c5cb-427f-b7f0-76a5e8e58b3e/apply"
   },
   {
-    "company": "Red Hat",
-    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-    "location": "Atlanta - MSO",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Atlanta---MSO/Senior-Data-Scientist--Go-To-Market-Strategy---Transformation_R-061095"
-  },
-  {
-    "company": "Ciklum",
-    "title": "Senior Full Stack Engineer",
-    "location": "Spain",
-    "country": "ES",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5447"
-  },
-  {
-    "company": "GSK",
-    "title": "Senior, AI Product Manager, ModelHub - Fixed Term Contract",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://jobs.gsk.com/us/en/job/449775"
-  },
-  {
-    "company": "Select Source Solutions",
-    "title": "Software Engineer II – Full Stack & Geospatial Applications",
-    "location": "Remote",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://selectsourcesolutions.applytojob.com/apply/jobs/details/lUOEl58d45"
-  },
-  {
     "company": "Spatial Front, Inc",
     "title": "Senior Full-Stack Software Engineer (Node.js)",
     "location": "US",
@@ -1133,6 +1078,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380649-senior-full-stack-software-engineer-m-f-div-?oga=true"
   },
   {
+    "company": "Brightspeed",
+    "title": "Senior Data Scientist",
+    "location": "Charlotte, NC, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T20:39:19Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Brightspeed/744000167304109-senior-data-scientist?oga=true"
+  },
+  {
     "company": "NVIDIA Corporation",
     "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
     "location": "Santa Clara, CA, US; US",
@@ -1175,6 +1131,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-14T23:00:47Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/uvg0Ux/jobs/staff-product-designer_london"
+  },
+  {
+    "company": "Viasat",
+    "title": "Full-Stack Software Engineer",
+    "location": "Remote (excluding ND, VT, or RI), United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T20:53:00Z",
+    "apply_url": "https://careers-viasat.icims.com/jobs/12854/login"
+  },
+  {
+    "company": "Viasat",
+    "title": "Software Engineer, Full Stack",
+    "location": "Remote (excluding ND, VT, or RI), United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T20:45:00Z",
+    "apply_url": "https://careers-viasat.icims.com/jobs/12887/login"
   },
   {
     "company": "Function",
@@ -1452,6 +1430,17 @@
     "apply_url": "https://jobs.lever.co/TrilogyFederal/47d2b901-b9f3-4fb8-989c-21ded1bb862d/apply"
   },
   {
+    "company": "Redcare Pharmacy",
+    "title": "Senior Product Designer – Pharma (Growth) (m/f/d)",
+    "location": "Köln, NRW, de",
+    "country": "DE",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T18:52:01Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000160280489-senior-product-designer-pharma-growth-m-f-d-?oga=true"
+  },
+  {
     "company": "Netflix",
     "title": "Senior Product Designer, Commerce XD",
     "location": "Remote, United States",
@@ -1505,6 +1494,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-26T16:39:45Z",
     "apply_url": "https://jobs.lever.co/tryjeeves/75cb18c2-fb97-4469-b000-2df1b7d73ce9/apply"
+  },
+  {
+    "company": "Lingraphica",
+    "title": "Sr. Product Designer (Remote)",
+    "location": "Princeton, NJ, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-21T13:56:50Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Lingraphica/744000156812949-sr-product-designer-remote-?oga=true"
   },
   {
     "company": "Care.com",
