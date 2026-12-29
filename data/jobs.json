@@ -11,17 +11,6 @@
     "apply_url": "https://wellfound.com/jobs/5377285-product-designer-ui-ux"
   },
   {
-    "company": "Flatirons Solutions",
-    "title": "Senior Product Manager",
-    "location": "Boulder, CO",
-    "country": "US",
-    "salary": "USD 150,000–200,000",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T14:21:03Z",
-    "apply_url": "https://flatironssolutions.pinpointhq.com/en/postings/aff2d5df-0fd2-4a8d-a12b-98c64cda5c34"
-  },
-  {
     "company": "LangChain",
     "title": "Senior Software Engineer, Database Reliability",
     "location": "Remote - Europe; New York, NY",
@@ -31,17 +20,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-24T06:16:59Z",
     "apply_url": "https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3/application"
-  },
-  {
-    "company": "Ad Hoc",
-    "title": "Sr Software Engineer - Front End/Back End (Library of Congress)",
-    "location": "Remote",
-    "country": "US",
-    "salary": "USD 90,000–140,000/year",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T01:21:29Z",
-    "apply_url": "https://jobs.ashbyhq.com/ad-hoc/1ce72a9e-7f49-47b0-b8c9-d5d66f785cd7/application"
   },
   {
     "company": "Aledade PBC",
@@ -55,26 +33,26 @@
     "apply_url": "https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671/apply"
   },
   {
-    "company": "Talkiatry",
-    "title": "Software Engineer DOLCE",
-    "location": "Remote",
+    "company": "Aledade PBC",
+    "title": "Senior Software Engineer II- Backend/Data",
+    "location": "Remote, United States",
     "country": "US",
-    "salary": "USD 130,000–145,000/year",
+    "salary": "USD 153,000–207,000/year",
     "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-23T18:28:05Z",
-    "apply_url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015/application"
+    "posted_at": "2026-12-23T21:22:37Z",
+    "apply_url": "https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d/apply"
   },
   {
-    "company": "Ocrolus",
-    "title": "Senior Product Manager - SMB",
-    "location": "United States",
+    "company": "Aledade PBC",
+    "title": "Senior Software Engineer I- Backend/Data",
+    "location": "Remote, United States",
     "country": "US",
-    "salary": "USD 170,000–190,000/year",
-    "visa_status": "registry_employer",
+    "salary": "USD 135,000–182,000/year",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-23T16:18:27Z",
-    "apply_url": "https://jobs.ashbyhq.com/ocrolus/f9d0e7bc-c7c0-4c9a-96e7-2dd56b7d40cc/application"
+    "posted_at": "2026-12-23T21:16:46Z",
+    "apply_url": "https://jobs.lever.co/aledade/353a0ece-d7b7-4f90-b487-dd1006f6488a/apply"
   },
   {
     "company": "TipHaus",
@@ -88,39 +66,6 @@
     "apply_url": "https://wellfound.com/jobs/5389241-software-engineer-full-stack"
   },
   {
-    "company": "Ocrolus",
-    "title": "Senior Product Manager",
-    "location": "United States",
-    "country": "US",
-    "salary": "USD 180,000–210,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T13:20:37Z",
-    "apply_url": "https://jobs.ashbyhq.com/ocrolus/20131c72-059b-433b-a25e-79abaafaf499/application"
-  },
-  {
-    "company": "Rain Technologies Inc.",
-    "title": "Senior IT Engineer, AI and Automation",
-    "location": "United States",
-    "country": "US",
-    "salary": "USD 100,000–115,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T23:24:58Z",
-    "apply_url": "https://jobs.ashbyhq.com/rain-technologies/835c0787-8909-465d-b928-e8e6bab1647c/application"
-  },
-  {
-    "company": "ClickHouse",
-    "title": "Staff Product Manager, Compliance",
-    "location": "United States; Denver; Chicago; Seattle; Austin; Phoenix; Washington D.C.; New York; Boston; San Francisco",
-    "country": "US",
-    "salary": "USD 220,000–290,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T21:27:00Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283/application"
-  },
-  {
     "company": "Innovative Solutions",
     "title": "Cloud Engineer- Machine Learning",
     "location": "Remote",
@@ -130,17 +75,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T19:11:52Z",
     "apply_url": "https://jobs.lever.co/innovativesol-2/c09f9483-be39-4a99-92b3-7a1d44256e8c/apply"
-  },
-  {
-    "company": "Softdrive",
-    "title": "QA Engineer, AI-Driven Test Automation",
-    "location": "Toronto",
-    "country": "CA",
-    "salary": "CAD 60,000–110,000/year",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T16:59:49Z",
-    "apply_url": "https://wellfound.com/jobs/3062416-qa-engineer-ai-driven-test-automation"
   },
   {
     "company": "Joko",
@@ -163,6 +97,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://vivsofttechnologiesfa.applytojob.com/apply/jobs/details/suFlcMVxx5"
+  },
+  {
+    "company": "Workday",
+    "title": "Principal Forward Deployed Engineer (Software Development)",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": "EUR 104,000–156,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T00:24:31Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/WsfyIG/jobs/principal-forward-deployed-engineer-software-development_ie_rr4pjw3z"
   },
   {
     "company": "Roblox",
@@ -188,17 +133,6 @@
   },
   {
     "company": "Divergent Technologies",
-    "title": "Full Stack Software Engineer",
-    "location": "Torrance, United States",
-    "country": "US",
-    "salary": "USD 122,430–194,390/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-14T00:08:57Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/ZIgdeC/jobs/full-stack-software-engineer_torrance_i7b5ougl"
-  },
-  {
-    "company": "Divergent Technologies",
     "title": "Senior Full Stack Software Engineer",
     "location": "Torrance, United States",
     "country": "US",
@@ -220,6 +154,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/ZIgdeC/jobs/staff-full-stack-software-engineer_torrance_vmipjmx6"
   },
   {
+    "company": "Ligatrix",
+    "title": "Product Designer, UI/UX for business platforms (part-time, US-based)",
+    "location": "Sheridan",
+    "country": "US",
+    "salary": "USD 66,000–139,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-13T18:03:10Z",
+    "apply_url": "https://wellfound.com/jobs/5314615-head-of-sales-operations-for-small-businesses-part-time-us-based-clone"
+  },
+  {
     "company": "Snap Inc.",
     "title": "Staff Machine Learning Engineer (Content Ranking Foundation, Level 6)",
     "location": "United States",
@@ -229,6 +174,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-11T00:18:56Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/ripg6A/jobs/staff-machine-learning-engineer-content-ranking-foundation-level-6_us_zeulrrqg"
+  },
+  {
+    "company": "Uniblox",
+    "title": "Senior Product Designer (UI/UX) – Simplicity-Driven Experiences",
+    "location": "India; United States",
+    "country": "US",
+    "salary": "INR 1,200,000–2,500,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T01:17:07Z",
+    "apply_url": "https://wellfound.com/jobs/2565839-senior-product-designer-ui-ux-simplicity-driven-experiences"
   },
   {
     "company": "Dropbox",
@@ -286,6 +242,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/6Hk8wo/jobs/senior-machine-learning-engineer-relevance-and-personalization-query-intelligence_us_7ayvaxkd"
   },
   {
+    "company": "Here Now Health",
+    "title": "Product Manager & Designer",
+    "location": "Remote",
+    "country": "US",
+    "salary": "USD 100,000–110,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-09T00:00:00Z",
+    "apply_url": "https://herenowhealth.applytojob.com/apply/jobs/details/72jBQjO19h"
+  },
+  {
     "company": "Pinterest",
     "title": "Principal Machine Learning Engineer (Ads Quality)",
     "location": "Palo Alto, United States",
@@ -319,6 +286,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/890ZLu/jobs/product-designer_us_ezs2juvn"
   },
   {
+    "company": "HighLevel",
+    "title": "Staff Product Designer, Graphics & Motion",
+    "location": "United Kingdom",
+    "country": "GB",
+    "salary": "GBP 120,000–140,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-04T19:00:38Z",
+    "apply_url": "https://jobs.lever.co/gohighlevel/c703869c-a5fa-4f6d-9f72-a3c51b68b9fb/apply"
+  },
+  {
     "company": "ClassPass",
     "title": "Senior Software Engineer – Data Science & Machine Learning",
     "location": "United States - Remote",
@@ -328,6 +306,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-23T20:40:37Z",
     "apply_url": "https://jobs.ashbyhq.com/ClassPass/ead579f3-60ae-4199-8983-92dd9d8a99d0/application"
+  },
+  {
+    "company": "A Place for Mom",
+    "title": "Staff Product Designer, Family Experience",
+    "location": "Remote-US",
+    "country": "US",
+    "salary": "USD 165,000–185,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-18T19:28:21Z",
+    "apply_url": "https://jobs.ashbyhq.com/a-place-for-mom/b30f8df5-47ec-4653-90c5-171a347c975a/application"
+  },
+  {
+    "company": "Suppli",
+    "title": "Product Designer",
+    "location": "Remote",
+    "country": "US",
+    "salary": "USD 150,000–200,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-16T20:06:11Z",
+    "apply_url": "https://jobs.lever.co/gosuppli/eddc0d05-03e4-4970-a5f6-7da368c76c39/apply"
   },
   {
     "company": "Prachub",
@@ -352,15 +352,103 @@
     "apply_url": "https://wellfound.com/jobs/5079536-junior-software-engineer-clone"
   },
   {
-    "company": "ClickHouse",
-    "title": "Machine Learning Engineer (AI/ML)",
-    "location": "New York; Detroit; Canada; Austin; Phoenix; Los Angeles; San Francisco; Dallas",
+    "company": "Iterable",
+    "title": "Senior Machine Learning Engineer, Agentic Context Retrieval and Search (Nova)",
+    "location": "REMOTE - US; Chicago, IL; San Francisco, CA; Atlanta, GA; Austin, TX; Boston, MA; Denver, CO; New York, NY",
     "country": "US",
-    "salary": "USD 170,000–238,000/year",
+    "salary": "USD 150,000–250,000/year",
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-10-07T13:21:59Z",
-    "apply_url": "https://jobs.ashbyhq.com/clickhouse/b3e6d985-b540-456c-8eee-edfd79580572/application"
+    "posted_at": "2026-11-06T23:23:22Z",
+    "apply_url": "https://jobs.ashbyhq.com/iterable/6cfb63d2-b119-4ef3-b1d7-466111fd5606/application"
+  },
+  {
+    "company": "Iterable",
+    "title": "Senior Machine Learning Engineer, Agentic Evals and Self-Improvement (Nova)",
+    "location": "REMOTE - US; Chicago, IL; San Francisco, CA; Atlanta, GA; Austin, TX; Boston, MA; Denver, CO; New York, NY",
+    "country": "US",
+    "salary": "USD 150,000–250,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T23:23:16Z",
+    "apply_url": "https://jobs.ashbyhq.com/iterable/ce6e144e-ce82-43ec-b2e8-a2c5f9b57766/application"
+  },
+  {
+    "company": "Iterable",
+    "title": "Senior Machine Learning Engineer, Nova Intelligence",
+    "location": "REMOTE - US; Chicago, IL; San Francisco, CA; Atlanta, GA; Austin, TX; Boston, MA; Denver, CO; New York, NY",
+    "country": "US",
+    "salary": "USD 150,000–250,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T23:23:06Z",
+    "apply_url": "https://jobs.ashbyhq.com/iterable/8ac0f284-3b6f-4edd-b0b0-55f96f75046b/application"
+  },
+  {
+    "company": "A Place for Mom",
+    "title": "Lead Product Designer, Family Experience",
+    "location": "Remote-US",
+    "country": "US",
+    "salary": "USD 165,000–185,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-05T20:43:16Z",
+    "apply_url": "https://jobs.ashbyhq.com/a-place-for-mom/ed9d9ea9-3112-499b-a987-dfb49322e858/application"
+  },
+  {
+    "company": "Payward",
+    "title": "Staff Product Designer - AI Products",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 127,200–254,400/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-03T17:32:10Z",
+    "apply_url": "https://jobs.ashbyhq.com/Payward/c41dff23-f502-42a7-a17e-5c8f759e7905/application"
+  },
+  {
+    "company": "HighLevel",
+    "title": "Staff Product Designer",
+    "location": "United Kingdom",
+    "country": "GB",
+    "salary": "GBP 120,000–140,000/year",
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-03T14:37:06Z",
+    "apply_url": "https://jobs.lever.co/gohighlevel/280b7a9a-107e-4ac7-b5c5-c07648a7e02e/apply"
+  },
+  {
+    "company": "Cohere",
+    "title": "Senior/Staff Backend Software Engineer (Inference)",
+    "location": "Canada",
+    "country": "CA",
+    "salary": "USD 205,000–315,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-31T00:10:11Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/kIkzZq/jobs/senior-staff-backend-software-engineer-inference_ca_cgzwjgcs"
+  },
+  {
+    "company": "Carbon Arc",
+    "title": "Data Scientist",
+    "location": "New York City",
+    "country": "US",
+    "salary": "USD 140,000–165,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-27T19:47:26Z",
+    "apply_url": "https://wellfound.com/jobs/4897650-data-scientist"
+  },
+  {
+    "company": "Tremendous",
+    "title": "Senior Product Designer, Foundations",
+    "location": "United States",
+    "country": "US",
+    "salary": "USD 200,000–265,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-09-18T21:44:26Z",
+    "apply_url": "https://jobs.ashbyhq.com/Tremendous/3ac0c612-6f73-4e07-ad29-9090cd7abcde/application"
   },
   {
     "company": "Revenue Analytics",
@@ -372,17 +460,6 @@
     "workplace_type": "remote",
     "posted_at": "2025-01-30T19:48:55Z",
     "apply_url": "https://jobs.lever.co/revenueanalytics/d1d069f6-be13-431b-94c9-626f5bed83c6/apply"
-  },
-  {
-    "company": "Coinrule",
-    "title": "Senior Full-Stack Engineer [Remote]",
-    "location": "London",
-    "country": "GB",
-    "salary": "USD 50,000–70,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2023-05-11T14:02:38Z",
-    "apply_url": "https://wellfound.com/jobs/629589-senior-full-stack-engineer-remote"
   },
   {
     "company": "SnagR",
@@ -418,17 +495,6 @@
     "apply_url": "https://jobs.ashbyhq.com/trm-labs/92d3b3fe-284b-4d68-890f-b5b26b64bd98/application"
   },
   {
-    "company": "MotorK",
-    "title": "Senior Product Solution Manager",
-    "location": "DE",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T11:28:38Z",
-    "apply_url": "https://apply.workable.com/j/87D375EBC0"
-  },
-  {
     "company": "Weekday AI",
     "title": "Data Scientist, AI Expert",
     "location": "US",
@@ -451,17 +517,6 @@
     "apply_url": "https://wellfound.com/jobs/5389546-founding-product-designer-ui-ux"
   },
   {
-    "company": "Overstory",
-    "title": "Senior Software Engineer",
-    "location": "United States; Sweden; Canada; Ireland; France; Portugal; United Kingdom; Netherlands; Denmark; Switzerland",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T00:29:51Z",
-    "apply_url": "https://jobs.ashbyhq.com/overstory/a001fbdb-0ca9-4735-8e31-c1410f200c17/application"
-  },
-  {
     "company": "Frequentis Deutschland",
     "title": "System & Software Engineer / Systemingenieur:in & Softwareentwickler:in (all genders) Linux, Java, …",
     "location": "28195 Bremen, Bremen, Deutschland",
@@ -471,17 +526,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-24T00:00:00Z",
     "apply_url": "https://www.get-in-it.de/jobsuche/p316450?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
-  },
-  {
-    "company": "Logicalis",
-    "title": "AI Engineer - Automation & Data Integration",
-    "location": "Frankfurt am Main",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T00:00:00Z",
-    "apply_url": "https://logicalis.wd3.myworkdayjobs.com/LogicalisCareers/job/Frankfurt-am-Main/AI-Engineer---Automation---Data-Integration_JR05361"
   },
   {
     "company": "ROLAND-Gruppe",
@@ -517,92 +561,15 @@
     "apply_url": "https://apply.workable.com/j/D9FEDF91BC"
   },
   {
-    "company": "SPREAD GmbH",
-    "title": "Senior Product Marketing Manager (f/m/d)",
-    "location": "Berlin, Germany",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T22:04:19Z",
-    "apply_url": "https://join.com/companies/spread/jobs/17067201-senior-product-marketing-manager-f-m-d"
-  },
-  {
-    "company": "Model N",
-    "title": "Sr. Product Manager",
-    "location": "Remote, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T21:43:52Z",
-    "apply_url": "https://jobs.lever.co/modeln/c8573a4c-5716-4821-ad51-5e4017ba0fa4/apply"
-  },
-  {
-    "company": "Brigit",
-    "title": "Senior Software Engineer - Fullstack, US Remote",
-    "location": "Remote",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T20:08:31Z",
-    "apply_url": "https://jobs.ashbyhq.com/brigit/dadfe50a-a234-481c-b284-3050d135d8ae/application"
-  },
-  {
-    "company": "Verifast",
-    "title": "AI Product Engineer",
-    "location": "CA | US",
+    "company": "BetterUp",
+    "title": "Software Engineer, Automation and Integrations (Legal Technology)",
+    "location": "Toronto (Remote)",
     "country": "CA",
     "salary": null,
     "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-23T20:00:58Z",
-    "apply_url": "https://apply.workable.com/j/3769378EB2"
-  },
-  {
-    "company": "i6 Group",
-    "title": "Product Manager (B2B)",
-    "location": "Manchester; London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T19:57:00Z",
-    "apply_url": "https://jobs.ashbyhq.com/i6/b60a4d73-2bf3-4ac9-84f8-f8b0b5f7d212/application"
-  },
-  {
-    "company": "Mimica",
-    "title": "Senior/Lead AI Engineer - Remote (UK)",
-    "location": "United Kingdom; Oxford; London; Machester; Bristol; Cambridge; Edinburgh",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T19:33:21Z",
-    "apply_url": "https://jobs.ashbyhq.com/mimica/3a1c1368-d8e9-4486-9c57-e1a00a020be9/application"
-  },
-  {
-    "company": "Mimica",
-    "title": "Senior/Lead AI Engineer - Remote (Europe)",
-    "location": "Europe; Netherlands; Germany; Czech Republic; Ireland; Portugal; France; Italy; Estonia; Sweden; Poland; Spain",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T19:33:14Z",
-    "apply_url": "https://jobs.ashbyhq.com/mimica/74f4e870-551a-44a5-b013-48efa3609a2e/application"
-  },
-  {
-    "company": "Super Dispatch",
-    "title": "Sr. Product Marketing Manager",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T19:11:35Z",
-    "apply_url": "https://superdispatch.breezy.hr/p/0f9ff5beb631-sr-product-marketing-manager"
+    "posted_at": "2026-12-23T22:14:37Z",
+    "apply_url": "https://jobs.ashbyhq.com/betterup/919df0ae-b219-4025-bc81-4a25812e53e7/application"
   },
   {
     "company": "Allwyn Corp",
@@ -627,37 +594,15 @@
     "apply_url": "https://jobs.ashbyhq.com/paddle/c7c490d4-dfac-4921-bfe5-4e61e6ad8387/application"
   },
   {
-    "company": "Paddle",
-    "title": "Senior AI Engineer",
-    "location": "UK; Portugal; Ireland",
-    "country": "GB",
+    "company": "Prointegrate",
+    "title": "Backend Engineer",
+    "location": "US",
+    "country": "US",
     "salary": null,
     "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-23T17:03:46Z",
-    "apply_url": "https://jobs.ashbyhq.com/paddle/c3b18b38-90c3-4bc8-8905-4161cfc8dc09/application"
-  },
-  {
-    "company": "Grapple Law",
-    "title": "Senior Product Manager",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T15:03:12Z",
-    "apply_url": "https://apply.workable.com/j/3EFDF09C93"
-  },
-  {
-    "company": "Natuvion GmbH",
-    "title": "AI Engineer (m/w/d)",
-    "location": "Remote job",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T14:46:23Z",
-    "apply_url": "https://natuvion.recruitee.com/o/ai-engineer-mwd-1/c/new"
+    "posted_at": "2026-12-23T14:41:15Z",
+    "apply_url": "https://apply.workable.com/j/B3BE67137C"
   },
   {
     "company": "PRECISE SOFTWARE SOLUTIONS INCORPORATED",
@@ -671,28 +616,6 @@
     "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4747807"
   },
   {
-    "company": "Constructor",
-    "title": "Senior Product Manager: Agent Tools",
-    "location": "Remote",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T13:14:13Z",
-    "apply_url": "https://jobs.ashbyhq.com/constructor/6e183993-f493-4183-8052-df1e216ac5ba/application"
-  },
-  {
-    "company": "OLX",
-    "title": "Senior Product Manager - Purchase Experience (Real Estate)",
-    "location": "Barcelona, Spain",
-    "country": "ES",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T12:20:37Z",
-    "apply_url": "https://jobs.eu.lever.co/olx/c58353e4-7600-44b0-a23f-88affc079af7/apply"
-  },
-  {
     "company": "Venios GmbH",
     "title": "Test Data Engineer (m/w/d) - Software & QA | 100 % remote DE/AT",
     "location": "DE; Frankfurt am Main, Hessen, DE; AT; Berlin, DE; Darmstadt, DE; Hamburg, DE; München, Bayern, DE; Köln, Nordrhein-Westfalen, DE; Aachen, Nordrhein-Westfalen, DE",
@@ -702,17 +625,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-23T11:30:33Z",
     "apply_url": "https://jobs.venios.de/jobs/69592103/Test-Data-Engineer-m-w-d---Software-QA-%7C-100-remote-DE-AT/"
-  },
-  {
-    "company": "OLX",
-    "title": "Senior Product Manager - Motors",
-    "location": "Barcelona, Spain",
-    "country": "ES",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T10:42:29Z",
-    "apply_url": "https://jobs.eu.lever.co/olx/e1809489-7727-4748-8be9-047a579f735d/apply"
   },
   {
     "company": "Weekday AI",
@@ -726,6 +638,17 @@
     "apply_url": "https://apply.workable.com/j/19922D85BD"
   },
   {
+    "company": "M-KOPA",
+    "title": "Senior Backend Engineer II (.NET)",
+    "location": "London; Newcastle; Bristol; Madrid; Belfast; Birmingham; Amsterdam; Lisbon; Edinburgh; Dublin; Manchester",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-23T09:59:26Z",
+    "apply_url": "https://jobs.ashbyhq.com/M-KOPA/ccbafd70-ddbd-4edf-92da-21599d09ae31/application"
+  },
+  {
     "company": "Turing Enterprise Inc.",
     "title": "Remote Full Stack Engineer",
     "location": "New York, NY, US | San Francisco, CA, US | Seattle, WA, US",
@@ -737,26 +660,15 @@
     "apply_url": "https://apply.workable.com/j/14E4B6810B"
   },
   {
-    "company": "OEConnection",
-    "title": "Product Marketing Manager",
-    "location": "US",
+    "company": "Turing Enterprise Inc.",
+    "title": "Remote Backend Engineer (Python/FastAPI)",
+    "location": "New York, NY, US | San Francisco, CA, US | Seattle, WA, US",
     "country": "US",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-23T05:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9268/apply"
-  },
-  {
-    "company": "OEConnection",
-    "title": "Sales Account Manager - Payments Product",
-    "location": "US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T05:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9276/apply"
+    "posted_at": "2026-12-23T08:31:43Z",
+    "apply_url": "https://apply.workable.com/j/A14BFB9416"
   },
   {
     "company": "World Trade Factory",
@@ -781,28 +693,6 @@
     "apply_url": "https://globalinformation.applicantpro.com/jobs/4316679"
   },
   {
-    "company": "CADFEM Germany GmbH",
-    "title": "Agentic AI Solutions Engineer*",
-    "location": "80331 München, Bayern, Deutschland | 85567 Grafing bei München, Bayern, Deutschland",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T00:00:00Z",
-    "apply_url": "https://www.yourfirm.de/job/detail/YF-56568/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000"
-  },
-  {
-    "company": "CADFEM Germany GmbH",
-    "title": "Physics AI Solutions Engineer*",
-    "location": "85567 Grafing bei München, Bayern, Deutschland | 80331 München, Bayern, Deutschland",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-23T00:00:00Z",
-    "apply_url": "https://www.yourfirm.de/job/detail/YF-56569/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000"
-  },
-  {
     "company": "Action1",
     "title": "Senior Software Engineer",
     "location": "IE",
@@ -814,15 +704,15 @@
     "apply_url": "https://apply.workable.com/j/E925B2F85A"
   },
   {
-    "company": "Veryon",
-    "title": "Product Marketing Manager, Business Aviation",
-    "location": "GB",
-    "country": "GB",
+    "company": "Agiloft",
+    "title": "Staff Software Engineer - Backend",
+    "location": "United States",
+    "country": "US",
     "salary": null,
-    "visa_status": "unknown",
+    "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-12-22T23:36:08Z",
-    "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Apply/4752840"
+    "posted_at": "2026-12-22T22:30:32Z",
+    "apply_url": "https://jobs.lever.co/agiloft/fb72d0df-6676-4b11-a61e-b57ce79a2000/apply"
   },
   {
     "company": "TTEC Digital",
@@ -834,17 +724,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-22T22:13:52Z",
     "apply_url": "https://jobs.lever.co/ttecdigital/a32cb8d7-3e1e-418c-874d-1c443a304fbb/apply"
-  },
-  {
-    "company": "Mable",
-    "title": "Principal Product Manager",
-    "location": "Sydney; Brisbane; Melbourne",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T21:37:08Z",
-    "apply_url": "https://jobs.lever.co/mable/af154e6d-dfce-4718-88be-d3ced6368309/apply"
   },
   {
     "company": "Intetics",
@@ -869,39 +748,6 @@
     "apply_url": "https://apply.workable.com/j/A65D52549A"
   },
   {
-    "company": "TRM Labs",
-    "title": "Software Engineer, Marketing AI & Automation",
-    "location": "United States; São Paulo, Brazil",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T18:28:01Z",
-    "apply_url": "https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701/application"
-  },
-  {
-    "company": "Paddle",
-    "title": "Senior Product Manager (Seller Risk)",
-    "location": "UK; Ireland",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T17:13:21Z",
-    "apply_url": "https://jobs.ashbyhq.com/paddle/0c66bf21-3296-419c-aa5e-a689e3d8ba4e/application"
-  },
-  {
-    "company": "E. Breuninger GmbH & Co.",
-    "title": "SEO Analytics & AI Engineer (m/w/d) // remote möglich",
-    "location": "Stuttgart, BW, de",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T16:59:10Z",
-    "apply_url": "https://jobs.smartrecruiters.com/EBreuningerGmbHCo/744000168579719--seo-analytics-ai-engineer-m-w-d-remote-moglich?oga=true"
-  },
-  {
     "company": "Coupa Software, Inc.",
     "title": "Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)",
     "location": "San Francisco Bay Area, United States",
@@ -913,59 +759,37 @@
     "apply_url": "https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547/apply"
   },
   {
-    "company": "Sigma Software",
-    "title": "Forward AI Deployment Engineer (FDE)",
-    "location": "Munich, BY, de",
-    "country": "DE",
+    "company": "EULER",
+    "title": "Product Designer",
+    "location": "United States",
+    "country": "US",
     "salary": null,
     "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-22T14:52:52Z",
-    "apply_url": "https://jobs.smartrecruiters.com/SigmaSoftware2/744000168547949-forward-ai-deployment-engineer-fde-?oga=true"
+    "posted_at": "2026-12-21T14:59:56Z",
+    "apply_url": "https://euler.breezy.hr/p/493f9623505f-product-designer"
   },
   {
-    "company": "Ground News",
-    "title": "Senior Product Manager",
-    "location": "Remote - Canada",
-    "country": "CA",
+    "company": "Sport Alliance GmbH",
+    "title": "Senior Backend Software Engineer – Stripe POS Integration (m/f/d)",
+    "location": "Remote (United Kingdom)",
+    "country": "GB",
     "salary": null,
     "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-22T12:41:16Z",
-    "apply_url": "https://jobs.ashbyhq.com/groundnews/5d9d3e13-1197-46d5-89bf-5e78411992e2/application"
+    "posted_at": "2026-12-21T07:24:25Z",
+    "apply_url": "https://jobs.eu.lever.co/sportalliance/647cccac-f116-4594-9a37-f8e40cab1063/apply"
   },
   {
-    "company": "KOPE AI Ltd",
-    "title": "Product Manager",
-    "location": "GB",
+    "company": "Sport Alliance GmbH",
+    "title": "Senior Backend Software Engineer – PayPal Integration (m/f/d)",
+    "location": "Remote (United Kingdom)",
     "country": "GB",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-21T10:50:31Z",
-    "apply_url": "https://apply.workable.com/j/5F201DCE74"
-  },
-  {
-    "company": "KOPE AI Ltd",
-    "title": "Software Engineer - Computational",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T10:46:40Z",
-    "apply_url": "https://apply.workable.com/j/B8C9A1F0A9"
-  },
-  {
-    "company": "KOPE AI Ltd",
-    "title": "Lead Software Engineer",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T10:35:23Z",
-    "apply_url": "https://apply.workable.com/j/EB08F58718"
+    "posted_at": "2026-12-21T06:51:41Z",
+    "apply_url": "https://jobs.eu.lever.co/sportalliance/c87d4549-c5cb-427f-b7f0-76a5e8e58b3e/apply"
   },
   {
     "company": "Spatial Front, Inc",
@@ -990,6 +814,17 @@
     "apply_url": "https://pdmi.breezy.hr/p/2bca398564d0-lead-senior-full-stack-engineer-pbm-pba"
   },
   {
+    "company": "ElevenLabs",
+    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+    "location": "Remote; Ireland; Europe; United States; United Kingdom",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T14:30:21Z",
+    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0/application"
+  },
+  {
     "company": "Prachub",
     "title": "Junior Data Scientist",
     "location": "San Francisco",
@@ -1001,15 +836,48 @@
     "apply_url": "https://wellfound.com/jobs/5375029-junior-data-scientist"
   },
   {
-    "company": "Clinigen",
-    "title": "Product Manager",
-    "location": "GB",
+    "company": "Prachub",
+    "title": "Junior Backend Engineer",
+    "location": "San Francisco",
+    "country": "US",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-18T00:55:35Z",
+    "apply_url": "https://wellfound.com/jobs/5375024-junior-backend-engineer"
+  },
+  {
+    "company": "Pavago",
+    "title": "Product Designer",
+    "location": "US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-17T13:35:53Z",
+    "apply_url": "https://apply.workable.com/j/62D5298C3F"
+  },
+  {
+    "company": "Monzo",
+    "title": "Lead Product Designer, Growth",
+    "location": "Cardiff, London or Remote (UK)",
     "country": "GB",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-17T11:54:52Z",
-    "apply_url": "https://apply.workable.com/j/62B044F6E6"
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8185694"
+  },
+  {
+    "company": "Telstra Health",
+    "title": "Product Designer - Salesforce (12 month Fixed Term Contract)",
+    "location": "Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://iaaktz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_2/job/1237"
   },
   {
     "company": "Nagarro",
@@ -1045,26 +913,37 @@
     "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167380649-senior-full-stack-software-engineer-m-f-div-?oga=true"
   },
   {
-    "company": "Autodesk",
-    "title": "Senior Product Manager – AEC Data (Lifecycle Data Integrity)",
-    "location": "GB",
-    "country": "GB",
+    "company": "Brightspeed",
+    "title": "Senior Data Scientist",
+    "location": "Charlotte, NC, us",
+    "country": "US",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-16T00:00:00Z",
-    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443155005093"
+    "posted_at": "2026-12-15T20:39:19Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Brightspeed/744000167304109-senior-data-scientist?oga=true"
   },
   {
-    "company": "Runware",
-    "title": "Senior Product Manager - LLM Inference",
-    "location": "GB",
-    "country": "GB",
+    "company": "Taskclan",
+    "title": "Founding Product & UX Designer",
+    "location": "Toronto; Ontario",
+    "country": "CA",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-15T06:05:50Z",
-    "apply_url": "https://apply.workable.com/j/1B08F71ECC"
+    "posted_at": "2026-12-15T17:30:53Z",
+    "apply_url": "https://wellfound.com/jobs/4716647-founding-product-ux-designer"
+  },
+  {
+    "company": "Nest Navigate",
+    "title": "Product Designer",
+    "location": "Los Angeles; New York City; San Francisco",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T04:41:42Z",
+    "apply_url": "https://wellfound.com/jobs/5317452-product-designer"
   },
   {
     "company": "NVIDIA Corporation",
@@ -1133,6 +1012,39 @@
     "apply_url": "https://careers-viasat.icims.com/jobs/12887/login"
   },
   {
+    "company": "SOSi",
+    "title": "Data Scientist",
+    "location": "Remote, OR, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T16:32:53Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SOSi1/3743990017427135-data-scientist?oga=true"
+  },
+  {
+    "company": "SOSi",
+    "title": "Data Governance & Metadata Scientist",
+    "location": "Remote, Remote, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T16:29:05Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SOSi1/3743990017426017-data-governance-metadata-scientist?oga=true"
+  },
+  {
+    "company": "Weekday AI",
+    "title": "Product Designer, AI Expert",
+    "location": "US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-14T08:02:47Z",
+    "apply_url": "https://apply.workable.com/j/9334F6A2A9"
+  },
+  {
     "company": "Function",
     "title": "Senior Product Designer (SuppCo)",
     "location": "United States",
@@ -1142,28 +1054,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-14T00:10:34Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/3Ewc7n/jobs/senior-product-designer-suppco_us_wszcf7nq"
-  },
-  {
-    "company": "BrightHire",
-    "title": "Senior/Staff Full Stack AI Engineer",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-14T00:06:09Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/ChB2SU/jobs/senior-staff-full-stack-ai-engineer_us_cy7lps3b"
-  },
-  {
-    "company": "BrightHire",
-    "title": "Staff / Principal Full Stack AI Engineer",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-14T00:06:09Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/ChB2SU/jobs/staff-principal-full-stack-ai-engineer_us_3qugt4pv"
   },
   {
     "company": "Twilio",
@@ -1199,15 +1089,15 @@
     "apply_url": "https://jobs.gem.com/accellor/am9icG9zdDr9n62DKgKBGDHs5gG2-p33"
   },
   {
-    "company": "Viasat",
-    "title": "Senior Software Engineer - Full-Stack",
-    "location": "Carlsbad, California; Remote (excluding ND, VT, or RI), United States; Germantown, Maryland",
-    "country": "US",
+    "company": "Frays.ai - Coalition Intelligence",
+    "title": "Founding Product & UX Designer — Frays.ai",
+    "location": "London",
+    "country": "GB",
     "salary": null,
-    "visa_status": "registry_employer",
+    "visa_status": "unknown",
     "workplace_type": "remote",
-    "posted_at": "2026-12-10T19:55:00Z",
-    "apply_url": "https://careers-viasat.icims.com/jobs/10116/login"
+    "posted_at": "2026-12-11T03:25:43Z",
+    "apply_url": "https://wellfound.com/jobs/5094372-co-founder-chief-technology-officer-cto-frays-ai-clone"
   },
   {
     "company": "Provenir Inc",
@@ -1219,6 +1109,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-10T16:57:05Z",
     "apply_url": "https://jobs.ashbyhq.com/ProvenirInc/c943bfab-a9b9-478f-9c42-792514baf227/application"
+  },
+  {
+    "company": "Neara",
+    "title": "Product Data Scientist",
+    "location": "Australia Remote",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-10T04:16:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85/application"
   },
   {
     "company": "Agriplace",
@@ -1241,17 +1142,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-09T22:55:46Z",
     "apply_url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f/apply"
-  },
-  {
-    "company": "Runware",
-    "title": "Staff Software Engineer - Serverless",
-    "location": "GB | US | FR | DE | ES | NL",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-09T14:36:15Z",
-    "apply_url": "https://apply.workable.com/j/3A932CE62B"
   },
   {
     "company": "Coinbase",
@@ -1287,15 +1177,48 @@
     "apply_url": "https://explore.jobs.netflix.net/careers/job/790319955593"
   },
   {
-    "company": "Lockheed Martin",
-    "title": "Full Stack Engineer Sr",
-    "location": "TX,US",
+    "company": "Mirantis",
+    "title": "Senior Backend Engineer",
+    "location": "Campbell, CA, us",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-12-07T20:58:40Z",
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478360292"
+    "posted_at": "2026-12-08T22:01:31Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000166072379-senior-backend-engineer-?oga=true"
+  },
+  {
+    "company": "Quantum Health",
+    "title": "Senior Product Designer",
+    "location": "Dublin, OH",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-08T18:28:19Z",
+    "apply_url": "https://jobs.lever.co/quantum-health/ddcb9952-16b2-4d74-a38e-907372bd2641/apply"
+  },
+  {
+    "company": "IFS",
+    "title": "Principal Product Designer, AI Experiences",
+    "location": "Itasca, Illinois, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-07T14:29:47Z",
+    "apply_url": "https://jobs.smartrecruiters.com/IFS1/744000165766099-principal-product-designer-ai-experiences?oga=true"
+  },
+  {
+    "company": "Natter",
+    "title": "Staff Product Designer",
+    "location": "Remote - GMT */-3hrs",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-07T12:03:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/Natter/a2e2c980-d6e0-4808-96ee-23349d753fb8/application"
   },
   {
     "company": "NVIDIA Corporation",
@@ -1342,6 +1265,17 @@
     "apply_url": "https://jobs.lever.co/termgrid/1d06d128-233a-48c5-8d88-7ee136599db3/apply"
   },
   {
+    "company": "Thumbtack",
+    "title": "Sr. Data Scientist, Business Analytics",
+    "location": "Remote, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-04T00:45:38Z",
+    "apply_url": "https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b/application"
+  },
+  {
     "company": "Kaluza",
     "title": "Technical Lead - Software Engineer",
     "location": "Edinburgh, United Kingdom",
@@ -1351,6 +1285,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-03T00:27:38Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/5ijIzF/jobs/technical-lead-software-engineer_edinburgh_usw3gjzw"
+  },
+  {
+    "company": "Megaport",
+    "title": "Senior Backend Software Engineer",
+    "location": "Australia; Sydney, New South Wales; Melbourne; Brisbane, Queensland; Canberra; New South Wales; Victoria",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-02T03:38:14Z",
+    "apply_url": "https://jobs.lever.co/megaport/366b1e83-0885-4570-b270-335ff74bbb3a/apply"
   },
   {
     "company": "NVIDIA Corporation",
@@ -1375,17 +1320,6 @@
     "apply_url": "https://jobs.lever.co/bounteous/c94795ec-3698-4ef9-be87-cc746830fda9/apply"
   },
   {
-    "company": "Sherweb",
-    "title": "Product Manager, Business Apps & AI",
-    "location": "Québec, Province, QC, Canada",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-01T18:12:39Z",
-    "apply_url": "https://recruiting.ultipro.ca/SHE5001SHER/JobBoard/167a1750-904f-40d0-baae-97445bab89ea/OpportunityDetail?opportunityId=d3f76538-11b6-495e-a17b-93b4c911fb6f"
-  },
-  {
     "company": "Luxury Presence",
     "title": "Staff Product Designer, Design Systems",
     "location": "United States",
@@ -1408,17 +1342,6 @@
     "apply_url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be/apply"
   },
   {
-    "company": "Med-Metrix",
-    "title": "Senior Software Engineer - Full Stack",
-    "location": "Parsippany-Troy Hills, NJ, US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-30T05:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/medmetrix/CANDIDATEPORTAL/jobs/11728/apply"
-  },
-  {
     "company": "Ripjar",
     "title": "Data Scientist - Core Analytics",
     "location": "GB",
@@ -1430,37 +1353,37 @@
     "apply_url": "https://apply.workable.com/j/73320E5151"
   },
   {
-    "company": "Lockheed Martin",
-    "title": "Full Stack Engineer Stf - E4",
-    "location": "Owego, NY, US",
+    "company": "TeamSnap",
+    "title": "Product Designer, Scheduling",
+    "location": "Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-23T20:17:27Z",
+    "apply_url": "https://jobs.lever.co/teamsnap/0c158d3c-a42e-4cea-88dc-cac74457918c/apply"
+  },
+  {
+    "company": "Learnosity",
+    "title": "Senior Full Stack Engineer",
+    "location": "Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-19T00:11:05Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-full-stack-engineer_ie_ogsvmldl"
+  },
+  {
+    "company": "Mirantis",
+    "title": "Software Engineer, Backend (Go)",
+    "location": "Raleigh, NC, us",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-11-19T15:16:45Z",
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477985579"
-  },
-  {
-    "company": "iCOMAT",
-    "title": "Senior Software Engineer",
-    "location": "Swindon, United Kingdom; Athina, Greece; Gloucester, United Kingdom; Bristol, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-18T11:09:27Z",
-    "apply_url": "https://careers.icomat.co.uk/jobs/8761020-senior-software-engineer"
-  },
-  {
-    "company": "Netflix",
-    "title": "Full-stack Engineer 4, User Data & Consent Experiences",
-    "location": "Remote, United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-17T00:00:00Z",
-    "apply_url": "https://explore.jobs.netflix.net/careers/job/790319561012"
+    "posted_at": "2026-11-17T23:19:37Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029-software-engineer-backend-go-?oga=true"
   },
   {
     "company": "Enverus",
@@ -1485,17 +1408,6 @@
     "apply_url": "https://jobs.lever.co/TrilogyFederal/47d2b901-b9f3-4fb8-989c-21ded1bb862d/apply"
   },
   {
-    "company": "Publitas.com B.V.",
-    "title": "Senior Product Manager, Data & Platform (SaaS / Remote)",
-    "location": "Remote job",
-    "country": "NL",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-13T08:59:41Z",
-    "apply_url": "https://jobs.publitas.com/o/senior-product-manager-data-platform-saas-remote/c/new"
-  },
-  {
     "company": "Massive Rocket",
     "title": "Software Development Engineer in Test (SDET)",
     "location": "Anywhere in UK",
@@ -1505,6 +1417,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-12T10:39:06Z",
     "apply_url": "https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1/apply"
+  },
+  {
+    "company": "Thumbtack",
+    "title": "Product Designer, Partnerships",
+    "location": "Remote, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T19:29:08Z",
+    "apply_url": "https://jobs.ashbyhq.com/thumbtack/610283d2-f374-49e1-9fd4-f6d48c1e7e87/application"
+  },
+  {
+    "company": "Redcare Pharmacy",
+    "title": "Senior Product Designer – Pharma (Growth) (m/f/d)",
+    "location": "Köln, NRW, de",
+    "country": "DE",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T18:52:01Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000160280489-senior-product-designer-pharma-growth-m-f-d-?oga=true"
   },
   {
     "company": "Netflix",
@@ -1518,15 +1452,26 @@
     "apply_url": "https://explore.jobs.netflix.net/careers/job/790319390945"
   },
   {
-    "company": "Lockheed Martin",
-    "title": "Full Stack Engineer Stf",
-    "location": "MI,US",
+    "company": "360Learning",
+    "title": "Product Designer",
+    "location": "Paris, Remote",
+    "country": "FR",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-05T15:25:46Z",
+    "apply_url": "https://jobs.lever.co/360learning/61f6ea5c-5ef1-4890-b1b9-1eee825680f3/apply"
+  },
+  {
+    "company": "US Foods",
+    "title": "Sr Data Scientist",
+    "location": "Rosemont, Illinois, United States of America",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-11-03T20:05:02Z",
-    "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477730662"
+    "posted_at": "2026-11-05T00:00:00Z",
+    "apply_url": "https://careers.usfoods.com/us/en/job/R282175"
   },
   {
     "company": "Wealthfront",
@@ -1551,6 +1496,50 @@
     "apply_url": "https://jobs.ashbyhq.com/expensify/096ff7eb-2a55-4867-b0d1-b9c4743dc576/application"
   },
   {
+    "company": "Stellar Cyber",
+    "title": "Machine Learning Infrastructure Engineer - LLM & Agentic AI",
+    "location": "US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-28T16:20:28Z",
+    "apply_url": "https://apply.workable.com/j/11E809C3BB"
+  },
+  {
+    "company": "Dollar General",
+    "title": "Machine Learning Engineer",
+    "location": "TN, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-28T00:00:00Z",
+    "apply_url": "https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2491"
+  },
+  {
+    "company": "TRM Labs",
+    "title": "Senior Machine Learning Engineer, Knowledge Layer",
+    "location": "North America; United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-27T16:04:17Z",
+    "apply_url": "https://jobs.ashbyhq.com/trm-labs/f906798e-b5da-440b-80a0-639356e72e1d/application"
+  },
+  {
+    "company": "Jeeves",
+    "title": "Senior Backend Engineer",
+    "location": "United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-26T16:39:45Z",
+    "apply_url": "https://jobs.lever.co/tryjeeves/75cb18c2-fb97-4469-b000-2df1b7d73ce9/apply"
+  },
+  {
     "company": "Twilio",
     "title": "Staff Product Designer",
     "location": "US",
@@ -1560,6 +1549,28 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-22T21:05:34Z",
     "apply_url": "https://twilio.eightfold.ai/careers/job/1099556720865"
+  },
+  {
+    "company": "Contentsquare",
+    "title": "Staff Product Designer, AI (East Coast)",
+    "location": "Raleigh, North Carolina",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-22T15:10:42Z",
+    "apply_url": "https://jobs.lever.co/contentsquare/af15ce6a-4685-47b8-9143-9b0d829bc053/apply"
+  },
+  {
+    "company": "Lingraphica",
+    "title": "Sr. Product Designer (Remote)",
+    "location": "Princeton, NJ, us",
+    "country": "US",
+    "salary": null,
+    "visa_status": "unknown",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-21T13:56:50Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Lingraphica/744000156812949-sr-product-designer-remote-?oga=true"
   },
   {
     "company": "Care.com",
@@ -1573,15 +1584,15 @@
     "apply_url": "https://jobs.smartrecruiters.com/Carecom1/3743990016035546-sr-product-designer?oga=true"
   },
   {
-    "company": "Runware",
-    "title": "Senior Product Manager - Serverless & Compute",
-    "location": "London, England, GB",
-    "country": "GB",
+    "company": "TRM Labs",
+    "title": "Senior Product Designer",
+    "location": "United States",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-09-30T12:26:07Z",
-    "apply_url": "https://apply.workable.com/j/1BFF7576E1"
+    "posted_at": "2026-09-29T00:06:50Z",
+    "apply_url": "https://jobs.ashbyhq.com/trm-labs/2a42c549-793f-4b2b-83c8-b87a94730e31/application"
   },
   {
     "company": "Linktree",
@@ -1672,26 +1683,37 @@
     "apply_url": "https://jobs.lever.co/xsolla/f4053c02-bf05-415c-89ce-eafabb325a06/apply"
   },
   {
-    "company": "Magnet Forensics",
-    "title": "Software Engineer - Magnet One (front-end, back-end, or full-stack opportunities)",
-    "location": "Waterloo, Ontario; Ottawa, Ontario; Toronto, Ontario; Canada; Calgary, Alberta",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-07-10T14:20:41Z",
-    "apply_url": "https://jobs.lever.co/magnetforensics/39181882-5eae-41c6-b494-c3d6791c978b/apply"
-  },
-  {
-    "company": "Spotted Zebra",
-    "title": "Senior Product Manager | Remote (UK)",
-    "location": "GB",
-    "country": "GB",
+    "company": "ACV Auctions",
+    "title": "Machine Learning Engineer III, Data",
+    "location": "Buffalo, NY, US",
+    "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-05-26T12:49:45Z",
-    "apply_url": "https://apply.workable.com/j/8821CE2FE8"
+    "posted_at": "2026-07-02T04:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/36674/apply"
+  },
+  {
+    "company": "ACV Auctions",
+    "title": "Machine Learning Engineer IV, Data",
+    "location": "Buffalo, NY, US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-07-02T04:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/36684/apply"
+  },
+  {
+    "company": "ClickHouse",
+    "title": "Senior Software Engineer (Backend) - AI/ML",
+    "location": "The Netherlands",
+    "country": "NL",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-06-01T12:18:00Z",
+    "apply_url": "https://jobs.ashbyhq.com/clickhouse/c4bb5a89-45de-4761-8d19-f8207faf49ea/application"
   },
   {
     "company": "Mythic",
@@ -1705,17 +1727,6 @@
     "apply_url": "https://jobs.lever.co/mythic-ai.com/e820511b-5aeb-462c-92ac-ee71afe24d56/apply"
   },
   {
-    "company": "Worklio",
-    "title": "Product Manager with Payroll Experience",
-    "location": "Remote - London, LND United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2024-05-28T13:36:13Z",
-    "apply_url": "https://worklio.atsmodule.com/job/805688/product-manager-with-payroll-experience"
-  },
-  {
     "company": "Metabase",
     "title": "Product Designer",
     "location": "Global Remote",
@@ -1725,6 +1736,17 @@
     "workplace_type": "remote",
     "posted_at": "2021-05-21T22:56:47Z",
     "apply_url": "https://jobs.lever.co/metabase/b6ab96a1-5d3f-4e5b-a611-5a79d333d62f/apply"
+  },
+  {
+    "company": "Metabase",
+    "title": "Software Engineer (Backend)",
+    "location": "Global Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2020-05-19T21:19:18Z",
+    "apply_url": "https://jobs.lever.co/metabase/85f454d8-e795-4978-8a2b-4b8bfa7d7c37/apply"
   },
   {
     "company": "Entefy",
@@ -1760,14 +1782,25 @@
     "apply_url": "https://jobs.lever.co/entefy/f4710c1b-fc48-4b51-bc80-557285b35385/apply"
   },
   {
-    "company": "Entefy",
-    "title": "Full Stack Engineer (Remote Position)",
-    "location": "Remote",
+    "company": "ActioNet, Inc.",
+    "title": "Sr. Data Scientist",
+    "location": "Remote, United States",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2017-12-21T22:46:13Z",
-    "apply_url": "https://jobs.lever.co/entefy/ebc5c49e-5454-4c23-b1d0-10c525fcd605/apply"
+    "posted_at": null,
+    "apply_url": "https://jobs.jobvite.com/actionet/job/owm7zfwi/apply"
+  },
+  {
+    "company": "IMCS Group",
+    "title": "Data Scientist",
+    "location": "Irving, Texas, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": null,
+    "apply_url": "https://imcsgroup78656.hire.trakstar.com/jobs/fk02c1l/"
   }
 ]
