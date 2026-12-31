@@ -132,17 +132,6 @@
     "apply_url": "https://jobs.ashbyhq.com/rain-technologies/835c0787-8909-465d-b928-e8e6bab1647c/application"
   },
   {
-    "company": "Gray Swan AI",
-    "title": "Product Manager",
-    "location": "Remote U.S. or Pittsburgh, PA",
-    "country": "US",
-    "salary": "USD 215,000–265,000/year",
-    "visa_status": "stated_yes",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-21T17:48:55Z",
-    "apply_url": "https://jobs.ashbyhq.com/Gray%20Swan%20AI/d71a05cd-b6a9-4a05-b851-dacd4c0785e2/application"
-  },
-  {
     "company": "VivSoft Technologies",
     "title": "Graphic & Product Designer",
     "location": "Remote",
@@ -726,28 +715,6 @@
     "apply_url": "https://apply.workable.com/j/4731B5EFC9"
   },
   {
-    "company": "Univaens",
-    "title": "Founding Product Designer (UI/UX)",
-    "location": "Delaware; Los Angeles; United States; San Francisco",
-    "country": "US",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T01:18:49Z",
-    "apply_url": "https://wellfound.com/jobs/5389546-founding-product-designer-ui-ux"
-  },
-  {
-    "company": "Tailscale",
-    "title": "Software Engineer, Infrastructure & Tooling",
-    "location": "Remote (Canada)",
-    "country": "CA",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-24T00:34:28Z",
-    "apply_url": "https://job-boards.greenhouse.io/tailscale/jobs/4766948005"
-  },
-  {
     "company": "Genpact",
     "title": "Lead Backend Engineer 4C",
     "location": "3409-G-LLC: C/O DataBank, 400S. Akard, Dallas, TX",
@@ -946,17 +913,6 @@
     "apply_url": "https://apply.workable.com/j/62B044F6E6"
   },
   {
-    "company": "Computer Services, Inc.",
-    "title": "Payments Senior Full-Stack Software Engineer, Qolo (C#/.NET & Angular)",
-    "location": "Remote, USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-17T00:00:00Z",
-    "apply_url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Remote-USA/Senior-Data-Analyst--Payments-Reporting-Qolo_R-100768"
-  },
-  {
     "company": "Freedom Mortgage",
     "title": "Full Stack AI Software Engineer",
     "location": "Remote (USA)",
@@ -988,6 +944,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-16T20:05:11Z",
     "apply_url": "https://jobs.smartrecruiters.com/Nagarro1/744000167514489-associate-principal-engineer-senior-net-full-stack-developer?oga=true"
+  },
+  {
+    "company": "Element Solutions",
+    "title": "ERP Product Manager",
+    "location": "Remote",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-16T14:20:24Z",
+    "apply_url": "https://jobs.lever.co/elementsolutions/22bb7c51-60d7-4de3-aea8-0d6d266dd541/apply"
   },
   {
     "company": "Bosch Group",
@@ -1144,17 +1111,6 @@
     "apply_url": "https://twilio.eightfold.ai/careers/job/1099557675240"
   },
   {
-    "company": "Learnosity",
-    "title": "Senior Product Manager (Build)",
-    "location": "Ireland",
-    "country": "IE",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-11T00:12:02Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-product-manager-build_ie_dkl32faj"
-  },
-  {
     "company": "Cambium Learning® Group",
     "title": "Senior Data Scientist I",
     "location": "Remote",
@@ -1210,15 +1166,15 @@
     "apply_url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107"
   },
   {
-    "company": "Greenlight Financial Technology",
-    "title": "Senior Product Designer",
-    "location": "Atlanta (Remote Friendly)",
+    "company": "Coinbase",
+    "title": "Staff Product Designer (Equities & Options)",
+    "location": "United States",
     "country": "US",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-12-09T22:55:46Z",
-    "apply_url": "https://jobs.lever.co/greenlight/b31e547b-1ed5-4290-b137-c56a4773096f/apply"
+    "posted_at": "2026-12-09T00:08:16Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/v9N3ax/jobs/staff-product-designer-equities-options_us_pa7qjyj7"
   },
   {
     "company": "BioMarin Pharmaceutical Inc.",
@@ -1430,6 +1386,17 @@
     "apply_url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169"
   },
   {
+    "company": "MongoDB",
+    "title": "Senior Software Engineer (Cloud Payments)",
+    "location": "Dublin, Ireland",
+    "country": "IE",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-28T00:13:24Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/O56YEK/jobs/senior-software-engineer-cloud-payments_dublin_jbkli37u"
+  },
+  {
     "company": "Stitch Fix",
     "title": "Principal Full-Stack Data Scientist - Foundational Models",
     "location": "Remote, USA",
@@ -1485,17 +1452,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/2bKFgR/jobs/senior-full-stack-engineer_ie_ogsvmldl"
   },
   {
-    "company": "Coinbase",
-    "title": "Staff Product Designer, Onchain Yield & Investments",
-    "location": "Remote - USA",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-18T18:07:40Z",
-    "apply_url": "https://www.coinbase.com/careers/positions/8397873?gh_jid=8397873"
-  },
-  {
     "company": "Mirantis",
     "title": "Software Engineer, Backend (Go)",
     "location": "Raleigh, NC, us",
@@ -1538,6 +1494,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-12T10:39:06Z",
     "apply_url": "https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1/apply"
+  },
+  {
+    "company": "Thumbtack",
+    "title": "Product Designer, Partnerships",
+    "location": "Remote, United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-06T19:29:08Z",
+    "apply_url": "https://jobs.ashbyhq.com/thumbtack/610283d2-f374-49e1-9fd4-f6d48c1e7e87/application"
   },
   {
     "company": "Dotmatics",
@@ -1725,6 +1692,17 @@
     "workplace_type": "remote",
     "posted_at": "2025-10-03T00:30:36Z",
     "apply_url": "https://jobs.lever.co/mythic-ai.com/e820511b-5aeb-462c-92ac-ee71afe24d56/apply"
+  },
+  {
+    "company": "Datavant",
+    "title": "Senior Full Stack Engineer",
+    "location": "Remote - United States",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2025-02-03T17:57:30Z",
+    "apply_url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=4518188008"
   },
   {
     "company": "Metabase",
