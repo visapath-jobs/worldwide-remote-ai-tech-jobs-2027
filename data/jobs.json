@@ -77,17 +77,6 @@
     "apply_url": "https://jobs.ashbyhq.com/Clera/b0a0dd5e-6e3a-4160-b0e4-cf905bc4a2ec/application"
   },
   {
-    "company": "USAI",
-    "title": "Senior Full-Stack Engineer",
-    "location": "Massachusetts",
-    "country": "US",
-    "salary": "USD 150,000–200,000/year",
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-25T22:36:38Z",
-    "apply_url": "https://wellfound.com/jobs/5314858-ai-engineer-agents-and-rag-clone"
-  },
-  {
     "company": "Joko",
     "title": "Software Engineer, Full-Stack",
     "location": "Paris; Barcelona",
@@ -594,17 +583,6 @@
     "apply_url": "https://ialmme.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ciklum-career/job/5448"
   },
   {
-    "company": "conmeet GmbH",
-    "title": "AI Engineer (m/w/d) - Schwerpunkt: Agentic Systems & Backend Engineering",
-    "location": "46325 Borken, Westfalen, Nordrhein Westfalen, Deutschland",
-    "country": "DE",
-    "salary": null,
-    "visa_status": "unknown",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-26T00:00:00Z",
-    "apply_url": "https://www.get-in-it.de/jobsuche/p313448?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-premium"
-  },
-  {
     "company": "NVIDIA Corporation",
     "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
     "location": "Santa Clara, CA, US; US",
@@ -836,6 +814,17 @@
     "apply_url": "https://apply.workable.com/j/62B044F6E6"
   },
   {
+    "company": "Computer Services, Inc.",
+    "title": "Payments Senior Full-Stack Software Engineer, Qolo (C#/.NET & Angular)",
+    "location": "Remote, USA",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Remote-USA/Senior-Data-Analyst--Payments-Reporting-Qolo_R-100768"
+  },
+  {
     "company": "Freedom Mortgage",
     "title": "Full Stack AI Software Engineer",
     "location": "Remote (USA)",
@@ -977,6 +966,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-15T00:00:00Z",
     "apply_url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Principal-Product-Designer--Mobile_R003515"
+  },
+  {
+    "company": "NVIDIA Corporation",
+    "title": "Staff Software Engineer, Full Stack",
+    "location": "Santa Clara, CA, US; US",
+    "country": "US",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://nvidia.eightfold.ai/careers/job/893399329075"
   },
   {
     "company": "hyperexponential",
@@ -1265,17 +1265,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/5ijIzF/jobs/technical-lead-software-engineer_edinburgh_usw3gjzw"
   },
   {
-    "company": "NVIDIA Corporation",
-    "title": "Senior Machine Learning Engineer, Perception - Autonomous Driving",
-    "location": "Santa Clara, CA, US; CA,US",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-02T00:00:00Z",
-    "apply_url": "https://nvidia.eightfold.ai/careers/job/893397790070"
-  },
-  {
     "company": "Bounteous",
     "title": "AI Application Architect/Engineer (AI Lead & Backend Architecture) - (Contract)",
     "location": "United States",
@@ -1397,15 +1386,15 @@
     "apply_url": "https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Remote-USA/Senior-Product-Designer--Home-Details-Page_P751902-1"
   },
   {
-    "company": "HMS Analytical Software",
-    "title": "AI Engineer / Data Scientist (m/w/d) – Machine Learning & Generative AI",
-    "location": "10178 Berlin, Berlin, Deutschland | 89073 Ulm, Donau, Baden Wuerttemberg, Deutschland | 40212 Düsseldorf, Nordrhein Westfalen, Deutschland | 69115 Heidelberg, Neckar, Baden Wuerttemberg, Deutschland",
-    "country": "DE",
+    "company": "BigCommerce",
+    "title": "Senior Software Engineer - Checkout Team)",
+    "location": "Australia - Remote",
+    "country": "AU",
     "salary": null,
-    "visa_status": "unknown",
+    "visa_status": "registry_employer",
     "workplace_type": "remote",
-    "posted_at": "2026-11-24T00:00:00Z",
-    "apply_url": "https://www.get-in-it.de/jobsuche/p315007?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
+    "posted_at": "2026-11-21T00:00:00Z",
+    "apply_url": "https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/Australia---Remote/Senior-Software-Engineer--Front-end-_JR102905"
   },
   {
     "company": "Stitch Fix",
@@ -1604,17 +1593,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-06T15:05:03Z",
     "apply_url": "https://www.jamasoftware.com/company/careers/posting/8049631?gh_jid=8049631"
-  },
-  {
-    "company": "Linktree",
-    "title": "Principal Product Designer",
-    "location": "United States",
-    "country": "US",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-09-11T15:51:14Z",
-    "apply_url": "https://jobs.gem.com/linktree/am9icG9zdDrWxzzbVFqGbDibd9TQp5qf"
   },
   {
     "company": "Virtualitics, Inc",
